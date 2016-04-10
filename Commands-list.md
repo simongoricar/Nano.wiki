@@ -53,6 +53,7 @@ Try 'em:
 `+quote` - returns a random quote to help you lighten up your day :P
   
 ######6. Funny/"meme" commands  
+`+cats` - because cats are cute  
 `+ayy` - ayy lmao  
 `+ayy lmao` - even more ayy lmao  
 `+wot` - you what?  
