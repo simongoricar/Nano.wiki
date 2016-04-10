@@ -1,0 +1,1 @@
+[Commands list](https://github.com/DefaltSimon/AyyBot/wiki/Commands-list)
