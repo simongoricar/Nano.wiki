@@ -1,14 +1,15 @@
 ####Here is a list of all available commands:
+######(Applies to *AyyBot* version **1.6.4**)
 
 ######1. Help commands (sent to pm)  
 `+help useful/admin/fun/meme` - commands divided into groups  
-`+help all` - all commands above made into a single one  
+`+help all` - all commands above made into a single message  
     - Tip: by adding `here` at the end of a command the bot will send the commands back to the channel and not to your pm  
 
 ######2. Conversation  
 `@AyyBot are you there` - will tell you if he's "sleeping"  
 `@AyyBot how are you` - just a fun command, replies ok only to the owner :P  
-`@AyyBot say <word>` - will reply with that work and tts if has permmission
+`@AyyBot say <word>` - will reply with that work and tts if has permmission  
 `@AyyBot prefix` - will tell you what prefix is used  
 Try 'em:  
 `@AyyBot are you real`  
@@ -26,9 +27,14 @@ Try 'em:
 `+games` - Makes use of the new game time module and tells you what game you have played and how much  
 `+uptime` - time since start  
 `+credits` - because the bot didn't make himself :)  
+`+eval/+calc` - calculator  
+`+timetosec 1.year` - just something is you're lazy
+  
+`ayybot.stats` - stats  
+`ayybot.status` - even more stats
 
 ######4. Admin commands  
-`+ping` - checks if the bot is working
+`+ping` - checks if the bot is working  
 `+kick <mention>` - kicks the person  
 `+ban <mention>` - bans the person  
 `+unban <mention>` - unbans the person  
@@ -40,9 +46,14 @@ Try 'em:
 `+cmd add !<trigger> <response>` - adds custom commands  
 `+cmd remove !<trigger>` - removes the command  
 `+cmd list` - returns a list of all custom commands  
+`+exec <code>` - executes the code and returns the output  
+`+download <picture link> ` - downloads the picture for +pic command  
+`+dlmanage` - manage your download directory
   
 `ayybot.sleep/wake` - hibernates/wakes the bot  
-`ayybot.whitelist/config.reload` - reloads whitelist or config  
+`ayybot.whitelist.rl` - reloads whitelist  
+`ayybot.config.rl` - reloads config  
+`ayybot.prefix.rl` - reloads prefix list  
 `ayybot.server.setup` - generates a server file  
 `ayybot.settings <keyword> <var>` - manages server settings  
 `ayybot.blacklistchannel <channel>` - blacklists a channel  
@@ -51,21 +62,21 @@ Try 'em:
 `ayybot.admins list` - lists current admins  
 `ayybot.invitelink` - sends you an OAuth2 link to invite the bot to your server (must be the owner)  
 `ayybot.leaveserver` - leaves the current server  
+`ayybot.changeavatar file/link|filename or link` - changes the avatar  
   
 ######5. Fun commands  
 `+roll <number>` - rolls a number from 0 to <number>  
 `+dice` - just like roll, but 1 to 6  
 `+decide <word1> <word2>` - decides between multiple words  
 `+8ball <question>` - "answers" your question in an 8ball-way.  
-`+gif <tag>` - sends a random gif with a matching <tag> from Giphy
-`+quote` - returns a random quote to help you lighten up your day :P
+`+gif <tag>` - sends a random gif with a matching <tag> from Giphy  
+`+quote` - returns a random quote to help you lighten up your day :P  
+`+pic <name>` - sends a picture from download dir  
   
 ######6. Funny/"meme" commands  
 `+cats` - because cats are cute  
-`+ayy` - ayy lmao  
+`+kappa` - kappa  
 `+ayy lmao` - even more ayy lmao  
-`+wot` - you what?  
-`+thecakeisalie` - is it really?  
-`+allstar` - just something  
+`+wot` - you what?   
 `+johncena` - da original John Cena meme  
-`+butwait` - *But wait!*. *There's more*.
+`+rip` - ripperoni
