@@ -1,82 +1,80 @@
 ####Here is a list of all available commands:
-######(Applies to *AyyBot* version **1.6.4**)
+######(Applies to *AyyBot* version **2.1**)
 
-######1. Help commands (sent to pm)  
-`+help useful/admin/fun/meme` - commands divided into groups  
-`+help all` - all commands above made into a single message  
-    - Tip: by adding `here` at the end of a command the bot will send the commands back to the channel and not to your pm  
+####1. Help commands  
+`!help` - helps you get familiar with the bot  
 
-######2. Conversation  
-`@AyyBot are you there` - will tell you if he's "sleeping"  
-`@AyyBot how are you` - just a fun command, replies ok only to the owner :P  
-`@AyyBot say <word>` - will reply with that work and tts if has permmission  
+####2. Conversation 
+All of these 'commands' apply to '@AyyBot message':  
+`how are you,`  
+`hi,`  
+`hey,`  
+`do you wanna build a snowman,`  
+`ayy,`  
+`rip,`  
+`do you have a master`  
+`what is this,`  
+`do you ever get tired,`  
+etc...  
+  
 `@AyyBot prefix` - will tell you what prefix is used  
-Try 'em:  
-`@AyyBot are you real`  
-`@AyyBot die`  
-`@AyyBot do you want to build a snowman?`  
-`@AyyBot hi`  
-`@AyyBot hello`  
-`@AyyBot stop`  
 
-######3. Useful commands  
-`+hello <mention>(optional)` - greets you or whoever was mentioned  
-`+wiki/+define <term>` - returns a summary of a term from Wikipedia  
-`+urban <term>` - returns a summary of a term from Urban dictionary  
-`+avatar <mention>(optional)` - posts a link of your of mentioned person's avatar  
-`+games` - Makes use of the new game time module and tells you what game you have played and how much  
-`+uptime` - time since start  
-`+credits` - because the bot didn't make himself :)  
-`+eval/+calc` - calculator  
-`+timetosec 1.year` - just something is you're lazy
+####3. Commands  
+`!hello <mention>` - Welcomes a **mentioned** person, or if no mentions are present, you.   
+`!wiki/!define <term>` - returns a summary of a term from Wikipedia  
+`!urban <term>` - returns a summary of a term from Urban dictionary  
+`!avatar <mention or name>` - posts a link of your of mentioned person's avatar  
+`!uptime` - time since start  
+`!ayybot/ayybot.info` - just some info  
+`!github` - gives you a link to the AyyBot repo on GitHub (here lol)  
+`!vote number` - designed for you to vote when a vote has been started (see !vote start)  
   
 `ayybot.stats` - stats  
-`ayybot.status` - even more stats
+`!stats` - stats  
+`ayybot.status` - even more stats  
+`!status` - even more stats  
+`ayybot.bug` - when you find a bug  
+`ayybot.prefix` - helps you find out the prefix  
 
-######4. Admin commands  
-`+ping` - checks if the bot is working  
-`+kick <mention>` - kicks the person  
-`+ban <mention>` - bans the person  
-`+unban <mention>` - unbans the person  
-`+vote start <name>+<option1>""<option2>""... (up to 5 choices, will be updated)` - starts a public vote  
-`+vote end` - ends an ongoing vote and displays the results  
-`+playing <status>` - changes the status message  
-`+members` - lists all members on the server (WARNING: do not use on big servers, the list will be too long!)  
-`+role add/remove/replacewith <rolename> <mention>` - does things with roles  
-`+cmd add !<trigger> <response>` - adds custom commands  
-`+cmd remove !<trigger>` - removes the command  
-`+cmd list` - returns a list of all custom commands  
-`+exec <code>` - executes the code and returns the output  
-`+download <picture link> ` - downloads the picture for +pic command  
-`+dlmanage` - manage your download directory
+####4. Admin commands  
+`!ping` - checks if the bot is working  
+`!kick <mention or name>` - kicks the person  
+`!ban <mention or name>` - bans the person  
+`!unban <mention or name>` - unbans the person  
+`!vote start "name bla bla" option1|option2|option3...` - starts a vote  
+`!vote end` - ends an ongoing vote and displays the results  
+`!playing <status>` - changes the status message  
+`!members` - lists all members on the server (WARNING: do not use on big servers, the list will be too long!)  
+`!user <mention or name>` - displays info about the user  
+`!role add/remove/replacewith <rolename> <mention>` - does things with roles  
+`!cmd add !<trigger> <response>` - adds custom commands  
+`!cmd remove !<trigger>` - removes the command  
+`!cmd list` - returns a list of all custom commands  
   
-`ayybot.sleep/wake` - hibernates/wakes the bot  
-`ayybot.whitelist.rl` - reloads whitelist  
-`ayybot.config.rl` - reloads config  
-`ayybot.prefix.rl` - reloads prefix list  
+`!getstarted` - Available to server owners and people with role named "Admin"  
+  
+`ayybot.sleep/wake` - hibernates/wakes the bot (only on that server)  
+`ayybot.reload` - reloads configuration    
 `ayybot.server.setup` - generates a server file  
-`ayybot.settings <keyword> <var>` - manages server settings  
-`ayybot.blacklistchannel <channel>` - blacklists a channel  
+`ayybot.settings keyword True/False` - manages server settings  
+`ayybot.blacklist add/remove channelname` - blacklists a channel  
 `ayybot.displaysettings` - displays current server settings  
 `ayybot.admins add/remove <mention>` - adds/removes a person from server admins (meaning that they can use admin commands)  
 `ayybot.admins list` - lists current admins  
-`ayybot.invitelink` - sends you an OAuth2 link to invite the bot to your server (must be the owner)  
+`ayybot.invite/!invite` - sends you an OAuth2 link to invite the bot to your server (must be the owner)  
 `ayybot.leaveserver` - leaves the current server  
-`ayybot.changeavatar file/link|filename or link` - changes the avatar  
   
-######5. Fun commands  
-`+roll <number>` - rolls a number from 0 to <number>  
-`+dice` - just like roll, but 1 to 6  
-`+decide <word1> <word2>` - decides between multiple words  
-`+8ball <question>` - "answers" your question in an 8ball-way.  
-`+gif <tag>` - sends a random gif with a matching <tag> from Giphy  
-`+quote` - returns a random quote to help you lighten up your day :P  
-`+pic <name>` - sends a picture from download dir  
+####5. Fun commands  
+`!roll number` - rolls a number from 0 to <number>  
+`!dice` - just like roll, but 1 to 6  
+`!decide something|something else` - decides between multiple words  
+`!8ball question|question...` - "answers" your question in an 8ball-way.  
+`!randomgif <tag>` - sends a random gif from Giphy  
+`!quote` - returns a random quote to help you lighten up your day :P  
   
-######6. Funny/"meme" commands  
-`+cats` - because cats are cute  
-`+kappa` - kappa  
-`+ayy lmao` - even more ayy lmao  
-`+wot` - you what?   
-`+johncena` - da original John Cena meme  
-`+rip` - ripperoni
+####6. Funny/"meme" commands  
+`!cat` - because cats are cute  
+`!kappa` - kappa  
+`!johncena` - yes. the John Cena meme  
+`!rip person` - rest in peperoni indeed  
+`ayy lmao` - even more ayy lmao  
