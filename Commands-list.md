@@ -1,11 +1,12 @@
-####Here is a list of all available commands:
-######(Applies to *AyyBot* version **2.1**)
-
+##Here is a list of all available commands:  
+#####(Applies to *AyyBot* version **2.1.2**)
+--
 ####1. Help commands  
 `!help` - helps you get familiar with the bot  
+`!help !command` - displays description of a command
 
 ####2. Conversation 
-All of these 'commands' apply to '@AyyBot message':  
+All of these 'commands' apply to `@AyyBot` mentions:  
 `how are you,`  
 `hi,`  
 `hey,`  
@@ -15,27 +16,43 @@ All of these 'commands' apply to '@AyyBot message':
 `do you have a master`  
 `what is this,`  
 `do you ever get tired,`  
-etc...  
+*etc...*  
   
-`@AyyBot prefix` - will tell you what prefix is used  
+`@AyyBot prefix` - will tell you what prefix is used (alias: `ayybot.prefix`)  
 
-####3. Commands  
+####3. Useful Commands  
 `!hello <mention>` - Welcomes a **mentioned** person, or if no mentions are present, you.   
 `!wiki/!define <term>` - returns a summary of a term from Wikipedia  
 `!urban <term>` - returns a summary of a term from Urban dictionary  
-`!avatar <mention or name>` - posts a link of your of mentioned person's avatar  
-`!uptime` - time since start  
-`!ayybot/ayybot.info` - just some info  
-`!github` - gives you a link to the AyyBot repo on GitHub (here lol)  
-`!vote number` - designed for you to vote when a vote has been started (see !vote start)  
+`!avatar <mention or name>` - posts a link to your or mentioned person's avatar  
+`!uptime` - time since startup  
+`!ayybot` - just some info (alias: `ayybot.info`)  
+`!github` - gives you a link to the AyyBot repo on GitHub  
+`!vote number` - designed for you to vote when a vote has been started (admins, see `!vote start`)  
   
-`ayybot.stats` - stats  
-`!stats` - stats  
-`ayybot.status` - even more stats  
-`!status` - even more stats  
-`ayybot.bug` - when you find a bug  
+`!roll number` - rolls a number from 0 to <number>  
+`!dice` - just like roll, but 1 to 6  
+`!decide something|something else` - decides between multiple words  
+`!8ball question|question...` - "answers" your question in an 8ball-way.  
+`!randomgif <tag>` - sends a random gif from Giphy  
+`!quote` - returns a random quote to help you lighten up your day :P  
+  
+`!stats` - stats (alias: `ayybot.stats`)  
+`!status` - even more stats (alias: `ayybot.status`)  
+`!bug` - when you find a bug (alias: `ayybot.bug`)  
 `ayybot.prefix` - helps you find out the prefix  
-
+  
+####4. Steam commands  
+`!steam community_url` - Searches for the specified steam id and displays basic info  
+`!steam friends community_url` - Searches for all friends that the user has  
+`!steam games community_url` - Searches for all owned games in user's account (including free ones)  
+  
+####5. Minecraft commands  
+`!mc item_name` - Searches for items and displays their details  
+`!mc item_id` - Works the same way  
+Alias: `!minecraft`  
+*FYI:* Items have also been grouped (for example, searching for 'wool' displays all colours of wool)  
+  
 ####4. Admin commands  
 `!ping` - checks if the bot is working  
 `!kick <mention or name>` - kicks the person  
@@ -51,26 +68,18 @@ etc...
 `!cmd remove !<trigger>` - removes the command  
 `!cmd list` - returns a list of all custom commands  
   
-`!getstarted` - Available to server owners and people with role named "Admin"  
+`!getstarted` - Helps you set up AyyBot on your server (available to server owners and people with role named "Admin")
   
-`ayybot.sleep/wake` - hibernates/wakes the bot (only on that server)  
-`ayybot.reload` - reloads configuration    
+`ayybot.sleep/wake` - hibernates/wakes the bot (only on that server, available to admins)  
+`ayybot.reload` - reloads configuration (owner)    
 `ayybot.server.setup` - generates a server file  
 `ayybot.settings keyword True/False` - manages server settings  
 `ayybot.blacklist add/remove channelname` - blacklists a channel  
 `ayybot.displaysettings` - displays current server settings  
 `ayybot.admins add/remove <mention>` - adds/removes a person from server admins (meaning that they can use admin commands)  
 `ayybot.admins list` - lists current admins  
-`ayybot.invite/!invite` - sends you an OAuth2 link to invite the bot to your server (must be the owner)  
+`ayybot.invite` - sends you an OAuth2 link to invite the bot to your server (must be the owner) (alias: `!invite`)  
 `ayybot.leaveserver` - leaves the current server  
-  
-####5. Fun commands  
-`!roll number` - rolls a number from 0 to <number>  
-`!dice` - just like roll, but 1 to 6  
-`!decide something|something else` - decides between multiple words  
-`!8ball question|question...` - "answers" your question in an 8ball-way.  
-`!randomgif <tag>` - sends a random gif from Giphy  
-`!quote` - returns a random quote to help you lighten up your day :P  
   
 ####6. Funny/"meme" commands  
 `!cat` - because cats are cute  
