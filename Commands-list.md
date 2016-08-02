@@ -1,5 +1,5 @@
 ##Here is a list of all available commands:  
-#####(Applies to *AyyBot* version **2.1.2**)
+#####(Applies to *AyyBot* version **2.1.3**)
 --
 ####1. Help commands  
 `!help` - helps you get familiar with the bot  
