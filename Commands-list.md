@@ -52,8 +52,11 @@ All of these 'commands' apply to `@AyyBot` mentions:
 `!mc item_id` - Works the same way  
 Alias: `!minecraft`  
 *FYI:* Items have also been grouped (for example, searching for 'wool' displays all colours of wool)  
+
+####6. TF2 commands  
+`!tf item_name` - Searches for item prices on backpack.tf  
   
-####4. Admin commands  
+####7. Admin commands  
 `!ping` - checks if the bot is working  
 `!kick <mention or name>` - kicks the person  
 `!ban <mention or name>` - bans the person  
@@ -81,7 +84,7 @@ Alias: `!minecraft`
 `ayybot.invite` - sends you an OAuth2 link to invite the bot to your server (must be the owner) (alias: `!invite`)  
 `ayybot.leaveserver` - leaves the current server  
   
-####6. Funny/"meme" commands  
+####8. Funny/"meme" commands  
 `!cat` - because cats are cute  
 `!kappa` - kappa  
 `!johncena` - yes. the John Cena meme  
