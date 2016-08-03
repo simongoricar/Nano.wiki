@@ -60,6 +60,11 @@ Alias: `!minecraft`
 `!tf [item_name]` - Searches for item prices on backpack.tf  
   
 ####7. Admin commands  
+`!welcomemsg [content]` - Sets the message sent when a member joins the server  
+`!banmsg [content]` - Sets the message sent when a member is banned  
+`!kickmsg [content]` - Sets the message sent when a member is kicked  
+For above commands, this formatting applies: ':user:' evaluates to user name (and @user in welcome msg); ':server' equals server name (welcome msg)  
+  
 `!notifydev [message]` - if you find a bug or exploit, please use this or join AyyBot lounge  
 `!ping` - checks if the bot is working  
 `!kick [mention or name]` - kicks the person  
@@ -80,7 +85,7 @@ Alias: `!minecraft`
 `ayybot.sleep/wake` - hibernates/wakes the bot (only on that server, available to admins)  
 `ayybot.reload` - reloads configuration (owner)    
 `ayybot.server.setup` - generates a server file  
-`ayybot.settings [keyword] [True/False]` - manages server settings  
+`ayybot.settings [keyword] [True/False]` - manages server settings  (keywords: wordfilter, spamfilter)
 `ayybot.blacklist [add/remove] [channelname]` - blacklists a channel  
 `ayybot.displaysettings` - displays current server settings  
 `ayybot.admins add/remove [mention]` - adds/removes a person from server admins (meaning that they can use admin commands)  
