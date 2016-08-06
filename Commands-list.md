@@ -1,5 +1,5 @@
 ##Here is a list of all available commands:  
-#####(Applies to *AyyBot* version **2.1.3**)
+#####(Applies to *Nano* version **2.1.4**)
 --
 
 **[] = mandatory, () = optional**  
@@ -8,7 +8,7 @@
 `!help !command` - displays description of a command
 
 ####2. Conversation 
-All of these 'commands' apply to `@AyyBot` mentions:  
+All of these 'commands' apply to `@Nano` mentions:  
 `how are you,`  
 `hi,`  
 `hey,`  
@@ -20,7 +20,7 @@ All of these 'commands' apply to `@AyyBot` mentions:
 `do you ever get tired,`  
 *etc...*  
   
-`@AyyBot prefix` - will tell you what prefix is used (alias: `ayybot.prefix`)  
+`@Nano prefix` - will tell you what prefix is used (alias: `nano.prefix`)  
 
 ####3. Useful Commands  
 `!hello (mention)` - Welcomes a **mentioned** person, or if no mentions are present, you.   
@@ -28,8 +28,8 @@ All of these 'commands' apply to `@AyyBot` mentions:
 `!urban [term]` - returns a summary of a term from Urban dictionary  
 `!avatar (mention or name)` - posts a link to your or mentioned person's avatar  
 `!uptime` - time since startup  
-`!ayybot` - just some info (alias: `ayybot.info`)  
-`!github` - gives you a link to the AyyBot repo on GitHub  
+`!nano` - just some info (alias: `nano.info`)  
+`!github` - gives you a link to the Nano repo on GitHub  
 `!vote number` - designed for you to vote on a choice when a vote has been started (admins, see `!vote start`)  
   
 `!roll number` - rolls a number from 0 to <number>  
@@ -40,10 +40,10 @@ All of these 'commands' apply to `@AyyBot` mentions:
 `!quote` - returns a random quote to help you lighten up your day :P  
 `!say [something]` - says 
   
-`!stats` - stats (alias: `ayybot.stats`)  
-`!status` - even more stats (alias: `ayybot.status`)  
-`!bug` - when you find a bug (alias: `ayybot.bug`)  
-`ayybot.prefix` - helps you find out the prefix  
+`!stats` - stats (alias: `nano.stats`)  
+`!status` - even more stats (alias: `nano.status`)  
+`!bug` - when you find a bug (alias: `nano.bug`)  
+`nano.prefix` - helps you find out the prefix  
   
 ####4. Steam commands  
 `!steam [community_url]` - Searches for the specified steam id and displays basic info  
@@ -65,7 +65,7 @@ Alias: `!minecraft`
 `!kickmsg [content]` - Sets the message sent when a member is kicked  
 For above commands, this formatting applies: ':user:' evaluates to user name (and @user in welcome msg); ':server' equals server name (welcome msg)  
   
-`!notifydev [message]` - if you find a bug or exploit, please use this or join AyyBot lounge  
+`!notifydev [message]` - if you find a bug or exploit, please use this or join 'Nano lounge'  
 `!ping` - checks if the bot is working  
 `!kick [mention or name]` - kicks the person  
 `!ban [mention or name]` - bans the person  
@@ -80,18 +80,18 @@ For above commands, this formatting applies: ':user:' evaluates to user name (an
 `!cmd remove ![trigger]` - removes the command  
 `!cmd list` - returns a list of all custom commands  
   
-`!getstarted` - Helps you set up AyyBot on your server (available to server owners and people with role named "Admin")
+`!getstarted` - Helps you set up Nano on your server (available to server owners and people with role named "Admin")
   
-`ayybot.sleep/wake` - hibernates/wakes the bot (only on that server, available to admins)  
-`ayybot.reload` - reloads configuration (owner)    
-`ayybot.server.setup` - generates a server file  
-`ayybot.settings [keyword] [True/False]` - manages server settings  (keywords: wordfilter, spamfilter)
-`ayybot.blacklist [add/remove] [channelname]` - blacklists a channel  
-`ayybot.displaysettings` - displays current server settings  
-`ayybot.admins add/remove [mention]` - adds/removes a person from server admins (meaning that they can use admin commands)  
-`ayybot.admins list` - lists current admins  
-`ayybot.invite` - sends you an OAuth2 link to invite the bot to your server (must be the owner) (alias: `!invite`)  
-`ayybot.leaveserver` - leaves the current server  
+`nano.sleep/wake` - hibernates/wakes the bot (only on that server, available to admins)  
+`nano.reload` - reloads configuration (owner)    
+`nano.server.setup` - generates a server file  
+`nano.settings [keyword] [True/False]` - manages server settings  (keywords: wordfilter, spamfilter)
+`nano.blacklist [add/remove] [channelname]` - blacklists a channel  
+`nano.displaysettings` - displays current server settings  
+`nano.admins add/remove [mention]` - adds/removes a person from server admins (meaning that they can use admin commands)  
+`nano.admins list` - lists current admins  
+`nano.invite` - sends you an OAuth2 link to invite the bot to your server (must be the owner) (alias: `!invite`)  
+`nano.leaveserver` - leaves the current server  
   
 ####8. Funny/"meme" commands  
 `!cat` - because cats are cute  
