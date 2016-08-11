@@ -72,7 +72,7 @@ For above commands, this formatting applies: ':user:' evaluates to user name (an
 `!unban [mention or name]` - unbans the person  
 `!vote start ["name bla bla" option1|option2|option3...]` - starts a vote  
 `!vote end` - ends an ongoing vote and displays the results  
-`!playing [status]` - changes the status message (owner)  
+`!playing [status]` - changes the status message (**owner**)  
 `!members` - lists all members on the server (WARNING: do not use on big servers, the list will be too long!)  
 `!user (mention or name)` - displays info about the user or you  
 `!role [add/remove/replacewith] [rolename] [mention]` - does things with roles  
@@ -80,10 +80,10 @@ For above commands, this formatting applies: ':user:' evaluates to user name (an
 `!cmd remove ![trigger]` - removes the command  
 `!cmd list` - returns a list of all custom commands  
   
-`!getstarted` - Helps you set up Nano on your server (available to server owners and people with role named "Admin")
+`!getstarted` - Helps you set up Nano on your server (available to server owners and people with role named "Nano Admin")
   
 `nano.sleep/wake` - hibernates/wakes the bot (only on that server, available to admins)  
-`nano.reload` - reloads configuration (owner)    
+`nano.reload` - reloads configuration (**owner**)    
 `nano.server.setup` - generates a server file  
 `nano.settings [keyword] [True/False]` - manages server settings  (keywords: wordfilter, spamfilter)
 `nano.blacklist [add/remove] [channelname]` - blacklists a channel  
