@@ -3,6 +3,7 @@
 --
 
 **[] = mandatory, () = optional**  
+FYI: (owner) means that only I as the author can use that command  
 ####1. Help commands  
 `!help` - helps you get familiar with the bot  
 `!help !command` - displays description of a command
