@@ -1,5 +1,5 @@
 ##Here is a list of all available commands:  
-#####(Applies to *Nano* version **2.1.4**)
+#####(Applies to *Nano* version **2.1.8**)
 --
 
 **[] = mandatory, () = optional**  
@@ -47,7 +47,7 @@ All of these 'commands' apply to `@Nano` mentions:
 `nano.prefix` - helps you find out the prefix  
   
 ####4. Steam commands  
-`!steam [community_url]` - Searches for the specified steam id and displays basic info  
+`!steam user [community_url]` - Searches for the specified steam id and displays basic info  
 `!steam friends [community_url]` - Searches for all friends that the user has  
 `!steam games [community_url]` - Searches for all owned games in user's account (including free ones)  
   
