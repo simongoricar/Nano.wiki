@@ -1,5 +1,5 @@
 ##Here is a list of all available commands:  
-#####(Applies to *Nano* version **2.1.8**)
+#####(Applies to *Nano* version **2.1.9**)
 --
 
 **[] = mandatory, () = optional**  
@@ -66,6 +66,7 @@ Alias: `!minecraft`
 `!kickmsg [content]` - Sets the message sent when a member is kicked  
 For above commands, this formatting applies: ':user:' evaluates to user name (and @user in welcome msg); ':server' equals server name (welcome msg)  
   
+`!nuke [amount]`- deleted the last x messages  
 `!notifydev [message]` - if you find a bug or exploit, please use this or join 'Nano lounge'  
 `!ping` - checks if the bot is working  
 `!kick [mention or name]` - kicks the person  
