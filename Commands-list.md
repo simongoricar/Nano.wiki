@@ -6,7 +6,11 @@
 FYI: (owner) means that only I as the author can use that command  
 ####1. Help commands  
 `!help` - helps you get familiar with the bot  
-`!help !command` - displays description of a command
+`!help !command` - displays description of a command  
+  
+`!notifydev [message]` - if you find a bug or exploit, please use this or join 'Nano lounge'  
+`!suggest [message]` - an alternative for !notifydev, when you have a suggestion  
+**If you need assistance, it's much better that you join the help server ;)**  
 
 ####2. Conversation 
 All of these 'commands' apply to `@Nano` mentions:  
@@ -67,7 +71,6 @@ Alias: `!minecraft`
 For above commands, this formatting applies: ':user:' evaluates to user name (and @user in welcome msg); ':server' equals server name (welcome msg)  
   
 `!nuke [amount]`- deleted the last x messages  
-`!notifydev [message]` - if you find a bug or exploit, please use this or join 'Nano lounge'  
 `!ping` - checks if the bot is working  
 `!kick [mention or name]` - kicks the person  
 `!ban [mention or name]` - bans the person  
