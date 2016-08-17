@@ -1,6 +1,21 @@
-##Welcome to the AyyBot wiki!
+##Welcome to the Nano wiki!  
+  
+###Main features  
+* Spam and swearing filter  
+* Fun and useful commands like !roll or !vote with the ability to add custom ones  
+* Game-related commands for TF2, Minecraft, Steam...  
+* Permissions  
+* Logging  
+  
+****  
+###Getting Nano  
+If you want Nano on your server, use [this invite link](https://discordapp.com/oauth2/authorize?client_id=171632249459048448&scope=bot&permissions=0x510917638).  
+**** 
+###More info  
+More info about the bot can be found on [this page](https://bots.discord.pw/bots/171633949532094464)  
 
-####AyyBot is a bot for Discord, a relatively new free messaging and voice platform.   
-
-I started the **AyyBot project** when Discord was just getting popular for it's free marketing model. It was a small project, a bot capable of doing only simple responses. Over a few months AyyBot evolved.  
-*Today it features more than 50 commands!*  
+----  
+  
+  
+####Running a copy of Nano on your computer  
+A short wiki page will be dedicated to this in the future :)
