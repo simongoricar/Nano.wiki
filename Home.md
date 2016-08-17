@@ -7,6 +7,8 @@
 * Permissions  
 * Logging  
   
+####All commands are listed [here](https://github.com/DefaltSimon/Nano/wiki/Commands-list)  
+  
 ****  
 ###Getting Nano  
 If you want Nano on your server, use [this invite link](https://discordapp.com/oauth2/authorize?client_id=171632249459048448&scope=bot&permissions=0x510917638).  
