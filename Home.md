@@ -4,6 +4,7 @@
 * Spam and swearing filter  
 * Fun and useful commands like !roll or !vote with the ability to add custom ones  
 * Game-related commands for TF2, Minecraft, Steam...  
+* IMDB search  
 * Permissions  
 * Logging  
   
