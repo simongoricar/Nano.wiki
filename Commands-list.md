@@ -1,5 +1,5 @@
 ##Here is a list of all available commands:  
-#####(Applies to *Nano* version **2.1.9**)
+#####(Applies to *Nano* version **2.2**)
 --
 
 **[] = mandatory, () = optional**  
@@ -64,7 +64,10 @@ Alias: `!minecraft`
 ####6. TF2 commands  
 `!tf [item_name]` - Searches for item prices on backpack.tf  
   
-####7. Admin commands  
+####7. IMDB commands  
+`!imdb [movie or tv series or person]` - Searches for info on imdb.com  
+  
+####8. Admin commands  
 `!welcomemsg [content]` - Sets the message sent when a member joins the server  
 `!banmsg [content]` - Sets the message sent when a member is banned  
 `!kickmsg [content]` - Sets the message sent when a member is kicked  
@@ -98,7 +101,7 @@ For above commands, this formatting applies: ':user:' evaluates to user name (an
 `nano.invite` - sends you an OAuth2 link to invite the bot to your server (must be the owner) (alias: `!invite`)  
 `nano.leaveserver` - leaves the current server  
   
-####8. Funny/"meme" commands  
+####9. Funny/"meme" commands  
 `!cat` - because cats are cute  
 `!kappa` - kappa  
 `!johncena` - yes. the John Cena meme  
