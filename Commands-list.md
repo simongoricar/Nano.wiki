@@ -65,7 +65,10 @@ Alias: `!minecraft`
 `!tf [item_name]` - Searches for item prices on backpack.tf  
   
 ####7. IMDB commands  
-`!imdb [movie or tv series or person]` - Searches for info on imdb.com  
+`!imdb search [name or title]` - Searches for info on imdb.com  
+`!imdb plot [title]` - Displays more detailed storyline  
+`!imdb rating [title]` - Displays user and Metascore ratings  
+`!imdb trailer [title]` - Gives you a link to the imdb.com trailer  
   
 ####8. Admin commands  
 `!welcomemsg [content]` - Sets the message sent when a member joins the server  
