@@ -1,5 +1,5 @@
 ##Here is a list of all available commands:  
-#####(Applies to *Nano* version **2.2**)
+#####(Applies to *Nano* version **2.2.1**)
 --
 
 **[] = mandatory, () = optional**  
@@ -70,7 +70,15 @@ Alias: `!minecraft`
 `!imdb rating [title]` - Displays user and Metascore ratings  
 `!imdb trailer [title]` - Gives you a link to the imdb.com trailer  
   
-####8. Admin commands  
+####8. Reminder/Timer commands  
+`!remind me in [sometime]: [message]` - sets a timer (sends the message to your dm)  
+`!remind here in [sometime]: [message]` - sets a timer (sends the message to the current channel)  
+`!remind list` - displays ongoing timers  
+`!remind remove [message or time in seconds OR all]` - removes the timer with supplied description (or all timers)  
+  
+**Time input examples:** `1h 3min 25s`, `2d 3min`, `6h 2s`, etc...  
+
+####9. Admin commands  
 `!welcomemsg [content]` - Sets the message sent when a member joins the server  
 `!banmsg [content]` - Sets the message sent when a member is banned  
 `!kickmsg [content]` - Sets the message sent when a member is kicked  
@@ -104,7 +112,7 @@ For above commands, this formatting applies: ':user:' evaluates to user name (an
 `nano.invite` - sends you an OAuth2 link to invite the bot to your server (must be the owner) (alias: `!invite`)  
 `nano.leaveserver` - leaves the current server  
   
-####9. Funny/"meme" commands  
+####10. Funny/"meme" commands  
 `!cat` - because cats are cute  
 `!kappa` - kappa  
 `!johncena` - yes. the John Cena meme  
