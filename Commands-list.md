@@ -75,6 +75,7 @@ Alias: `!minecraft`
 `!remind here in [sometime]: [message]` - sets a timer (sends the message to the current channel)  
 `!remind list` - displays ongoing timers  
 `!remind remove [message or time in seconds OR all]` - removes the timer with supplied description (or all timers)  
+`!remind` - help message
   
 **Time input examples:** `1h 3min 25s`, `2d 3min`, `6h 2s`, etc...  
 
