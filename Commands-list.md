@@ -78,6 +78,7 @@ Alias: `!minecraft`
 `!remind` - help message
   
 **Time input examples:** `1h 3min 25s`, `2d 3min`, `6h 2s`, etc...  
+Please do not use plural keywords (such as _mins_, _hrs_, ...).  
 
 ####9. Admin commands  
 `!welcomemsg [content]` - Sets the message sent when a member joins the server  
@@ -89,6 +90,7 @@ For above commands, this formatting applies: ':user:' evaluates to user name (an
 `!ping` - checks if the bot is working  
 `!kick [mention or name]` - kicks the person  
 `!ban [mention or name]` - bans the person  
+`!softban [time] [@mention]` - temporarily bans the member  
 `!unban [mention or name]` - unbans the person  
 `!vote start ["name bla bla" option1|option2|option3...]` - starts a vote  
 `!vote end` - ends an ongoing vote and displays the results  
