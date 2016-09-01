@@ -1,5 +1,5 @@
 ##Here is a list of all available commands:  
-#####(Applies to *Nano* version **2.2.1**)
+#####(Applies to *Nano* version **2.2.2**)
 --
 
 **[] = mandatory, () = optional**  
