@@ -108,7 +108,7 @@ For above commands, this formatting applies: ':user:' evaluates to user name (an
 `nano.reload` - reloads configuration (**owner**)    
 `nano.server.setup` - generates a server file  
 `nano.settings [keyword] [True/False]` - manages server settings  (keywords: wordfilter, spamfilter, invitefilter)
-`nano.blacklist [add/remove] [channelname]` - blacklists a channel  
+`nano.blacklist [add/remove/list] [channelname]` - blacklists a channel  
 `nano.displaysettings` - displays current server settings  
 `nano.admins add/remove [mention]` - adds/removes a person from server admins (meaning that they can use admin commands)  
 `nano.admins list` - lists current admins  
