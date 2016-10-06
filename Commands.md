@@ -6,7 +6,7 @@
 FYI: (owner) means that only I as the author can use that command  
 ####1. Help commands  
 `!help` - helps you get familiar with the bot  
-`!help !command` - displays description of a command  
+`!help [command]` - displays description of a command  
   
 `!notifydev [message]` - if you find a bug or exploit, please use this or join 'Nano lounge'  
 `!suggest [message]` - an alternative for !notifydev, when you have a suggestion  
@@ -104,7 +104,7 @@ For above commands, this formatting applies: ':user:' evaluates to user name (an
 `!members` - lists all members on the server (WARNING: do not use on big servers, the list will be too long!)  
 `!user (mention or name)` - displays info about the user or you  
 `!role [add/remove/replacewith] [rolename] [mention]` - does things with roles  
-`!cmd add ![trigger] [response]` - adds custom commands  
+`!cmd add [trigger]|[response]` - adds custom commands  
 `!cmd remove ![trigger]` - removes the command  
 `!cmd list` - returns a list of all custom commands  
   
