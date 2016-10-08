@@ -8,7 +8,7 @@
 * Permissions  
 * Logging  
   
-####All commands are listed [here](https://github.com/DefaltSimon/Nano/wiki/Commands-list)  
+####All commands are listed [here](https://github.com/DefaltSimon/Nano/wiki/Commands)  
   
 ****  
 ###Getting Nano  
