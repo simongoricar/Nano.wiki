@@ -92,7 +92,7 @@ Please do not use plural keywords (such as _mins_, _hrs_, ...).
 `!kickmsg [content]` - Sets the message sent when a member is kicked  
 For above commands, this formatting applies: ':user:' evaluates to user name (and @user in welcome msg); ':server' equals server name (welcome msg)  
   
-`!nuke [amount]`- deleted the last x messages  
+`!nuke [amount]`- deletes the last x messages  
 `!ping` - checks if the bot is working  
 `!kick [mention or name]` - kicks the person  
 `!ban [mention or name]` - bans the person  
