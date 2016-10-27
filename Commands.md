@@ -6,6 +6,7 @@
 FYI: (owner) means that only I as the author can use that command  
 ####1. Help commands  
 `!help` - helps you get familiar with the bot  
+`!help simple`- just some of the smaller/simpler commands  
 `!help [command]` - displays description of a command  
   
 `!notifydev [message]` - if you find a bug or exploit, please use this or join 'Nano lounge'  
@@ -37,7 +38,7 @@ All of these 'commands' apply to `@Nano` mentions:
 `!github` - gives you a link to the Nano repo on GitHub  
 `!vote number` - designed for you to vote on a choice when a vote has been started (admins, see `!vote start`)  
   
-`!roll number` - rolls a number from 0 to <number>  
+`!roll number`/`!rng number` - rolls a number from 0 to <number>  
 `!dice` - just like roll, but 1 to 6  
 `!decide something|something else` - decides between multiple words  
 `!8ball [question|question...]` - "answers" your question in an 8ball-way.  
@@ -90,6 +91,7 @@ Please do not use plural keywords (such as _mins_, _hrs_, ...).
 `!welcomemsg [content]` - Sets the message sent when a member joins the server  
 `!banmsg [content]` - Sets the message sent when a member is banned  
 `!kickmsg [content]` - Sets the message sent when a member is kicked  
+`!leavemsg [content]` - Sets the message sent when a member leaves the server  
 For above commands, this formatting applies: ':user:' evaluates to user name (and @user in welcome msg); ':server' equals server name (welcome msg)  
   
 `!nuke [amount]`- deletes the last x messages  
@@ -108,12 +110,16 @@ For above commands, this formatting applies: ':user:' evaluates to user name (an
 `!cmd remove ![trigger]` - removes the command  
 `!cmd list` - returns a list of all custom commands  
   
+`!mute [@mention]`- mutes the mentioned person (deletes all future messages)  
+`!unmute [@mention]` - unmutes the mentioned person  
+`!mute list` - displays a list of all muted members  
+  
 `!getstarted` - Helps you set up Nano on your server (available to server owners and people with role named "Nano Admin")
   
 `nano.sleep/wake` - hibernates/wakes the bot (only on that server, available to admins)  
 `nano.reload` - reloads configuration (**owner**)    
 `nano.server.setup` - generates a server file  
-`nano.settings [keyword] [True/False]` - manages server settings  (keywords: wordfilter, spamfilter, invitefilter)
+`nano.settings [keyword] [True/False]` - manages server settings  (keywords: wordfilter, spamfilter, invitefilter)  
 `nano.blacklist [add/remove/list] [channelname]` - blacklists a channel  
 `nano.displaysettings` - displays current server settings  
 `nano.admins add/remove [mention]` - adds/removes a person from server admins (meaning that they can use admin commands)  
