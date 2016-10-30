@@ -1,5 +1,5 @@
 ##Here is a list of all available commands:  
-#####(Applies to *Nano* version **3.0**)
+#####(Applies to *Nano* version **3.0.3**)
 --
 
 **[] = mandatory, () = optional**  
@@ -49,7 +49,7 @@ All of these 'commands' apply to `@Nano` mentions:
 `!stats` - stats (alias: `nano.stats`)  
 `!status` - even more stats (alias: `nano.status`)  
 `!bug` - when you find a bug (alias: `nano.bug`)  
-`nano.prefix` - helps you find out the prefix  
+`nano.prefix`/ `@Nano prefix` - helps you find out the prefix  
   
 ####4. Steam commands  
 `!steam user [community_url]` - Searches for the specified steam id and displays basic info  
@@ -76,7 +76,7 @@ Alias: `!minecraft`
 `!remind here in [sometime]: [message]` - sets a timer (sends the message to the current channel)  
 `!remind list` - displays ongoing timers  
 `!remind remove [message or time in seconds OR all]` - removes the timer with supplied description (or all timers)  
-`!remind` - help message
+`!remind help` - help message
   
 **Time input examples:** `1h 3min 25s`, `2d 3min`, `6h 2s`, etc...  
 Please do not use plural keywords (such as _mins_, _hrs_, ...).  
@@ -93,13 +93,13 @@ For above commands, this formatting applies: ':user:' evaluates to user name (an
 `!kick [mention or name]` - kicks the person  
 `!ban [mention or name]` - bans the person  
 `!softban [time] [@mention]` - temporarily bans the member  
-`!unban [mention or name]` - unbans the person  
+`!unban [mention or name]` - unbans the person (temporarily unavailable)  
 `!vote start ["name bla bla" option1|option2|option3...]` - starts a vote  
 `!vote end` - ends an ongoing vote and displays the results  
 `!playing [status]` - changes the status message (**owner**)  
 `!members` - lists all members on the server (WARNING: do not use on big servers, the list will be too long!)  
 `!user (mention or name)` - displays info about the user or you  
-`!role [add/remove/replacewith] [rolename] [mention]` - does things with roles  
+`!role [add/remove/replaceall] [role_name] [@mention]` - does things with roles  
 `!cmd add [trigger]|[response]` - adds custom commands  
 `!cmd remove ![trigger]` - removes the command  
 `!cmd list` - returns a list of all custom commands  
@@ -108,11 +108,11 @@ For above commands, this formatting applies: ':user:' evaluates to user name (an
 `!unmute [@mention]` - unmutes the mentioned person  
 `!mute list` - displays a list of all muted members  
   
-`!getstarted` - Helps you set up Nano on your server (available to server owners and people with role named "Nano Admin")
+`!setup / nano.serversetup` - Helps you set up Nano on your server (available to server owners and admins)
   
-`nano.sleep/wake` - hibernates/wakes the bot (only on that server, available to admins)  
+`nano.sleep/wake` - hibernates / wakes the bot (only on that server, available to admins)  
 `nano.reload` - reloads configuration (**owner**)    
-`nano.server.setup` - generates a server file  
+`nano.serverreset` - sets all Nano-related settings to default for the server    
 `nano.settings [keyword] [True/False]` - manages server settings  (keywords: wordfilter, spamfilter, invitefilter)  
 `nano.blacklist [add/remove/list] [channelname]` - blacklists a channel  
 `nano.displaysettings` - displays current server settings  
