@@ -1,5 +1,5 @@
 #Here is a list of all available commands:  
-#####(Applies to *Nano* version **3.2.3**)
+#####(Applies to *Nano* version **3.3**)
 ---
 
 ##1. Basic
@@ -110,19 +110,9 @@ Please do **not** use **plural keywords** (such as mins, hrs, ...).
 
 ---  
 
-##2. Admin commands
-These commands can only be accessed by admins. A member is counted as an admin if: he/she has a role named "Nano Admin" OR if the user was added to the admin list (see *Admin managment*).  
-
-
-###Custom commands
-
-`!cmd add command|response` - Adds a command to the server  
-`!cmd list`  - Returns a server-specific command list  
-`!cmd remove [command]` - Removes a command from the server  
-`!cmd status [command]` - Displays how many commands you have and how many more you can register  
-
-
-###Moderation
+##2. Moderator commands  
+There commands can only be accessed by moderators. A member is counted as an admin if: he/she has a role named "Nano Mod".  
+  
 `!ban`/`nano.ban [mention]` - Bans a member  
 `!unban`/`nano.unban [mention]` - Unbans a member  
 `!kick`/`nano.kick [mention]` - Kicks a member  
@@ -134,8 +124,22 @@ These commands can only be accessed by admins. A member is counted as an admin i
   
 `!nuke`  - Nukes (deletes) last x messages  
 `!purge [amount] [user name]` - Similar to !nuke - deletes messages from the specified user in the last `amount`  
+  
+  
+---
+  
+##2. Admin commands
+These commands can only be accessed by admins. A member is counted as an admin if: he/she has a role named "Nano Admin" OR if the user was added to the admin list (see *Admin managment*).  
+Admins can also access all moderator commands.  
 
 
+###Custom commands
+
+`!cmd add command|response` - Adds a command to the server  
+`!cmd list`  - Returns a server-specific command list  
+`!cmd remove [command]` - Removes a command from the server  
+`!cmd status [command]` - Displays how many commands you have and how many more you can register  
+  
 ###Server settings
 
 Admins can put nano to "sleep" - the bot will not respond to any commands. The command is effective only on that server, of course.  
