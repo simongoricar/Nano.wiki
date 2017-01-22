@@ -123,7 +123,6 @@ There commands can only be accessed by moderators. A member is counted as an adm
 `!muted`  - Displays a list of all members currently muted  
   
 `!nuke`  - Nukes (deletes) last x messages  
-`!purge [amount] [user name]` - Similar to !nuke - deletes messages from the specified user in the last `amount`  
   
   
 ---
