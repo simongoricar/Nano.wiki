@@ -129,7 +129,6 @@ There commands can only be accessed by moderators. A member is counted as an adm
   
 ##2. Admin commands
 These commands can only be accessed by admins. A member is counted as an admin if: he/she has a role named "Nano Admin" OR if the user was added to the admin list (see *Admin managment*).  
-Admins can also access all moderator commands.  
 
 
 ###Custom commands
