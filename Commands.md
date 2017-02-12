@@ -1,5 +1,5 @@
 #Here is a list of all available commands:  
-#####(Applies to *Nano* version **3.3**)
+#####(Applies to *Nano* version **3.3.2**)
 ---
 
 ##1. Basic
