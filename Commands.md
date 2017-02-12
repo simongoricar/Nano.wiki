@@ -154,9 +154,17 @@ Admins can put nano to "sleep" - the bot will not respond to any commands. The c
   
 `nano.serverreset`  - Resets all server settings to the default  
 `nano.setup`/`!setup`  - Helps admins set up basic settings for the bot ('guided' setup)  
-`nano.settings [setting] [True/False]` - Sets server settings like word, spam and invite filtering and changes log channel  
 `nano.displaysettings`  - Displays all server settings  
 `nano.changeprefix` prefix - Changes the prefix on the server  
+  
+#####**Moderation settings**  
+######Sets server settings like word, spam, invite filtering and log channel  
+
+`nano.settings logchannel [None/channel name]` - sets the log channel (set to None to disable)  
+`nano.settings spamfilter [True/False]` - enables or disables the spam filter  
+`nano.settings wordfilter [True/False]` - enables or disables the swearing filter  
+`nano.settings invitefilter [True/False]` - enables or disables the invite filter  
+
   
 ######**Blacklisting** makes Nano not respond to commands in the channels you choose.  
 `nano.blacklist add [channel name]` - Adds a channel to command blacklist  
@@ -169,7 +177,7 @@ Admins can put nano to "sleep" - the bot will not respond to any commands. The c
 `!role replaceall [role name] [mention]` - Replace all roles with the specified one for a user  
 
 ###Admin management
-If you do not want to assign roles, you can use this command (NOT RECOMMENDED)
+If you do not want to assign roles, you can use this command *(NOT RECOMMENDED)*  
 
 `nano.admins add [mention]` - Adds a user to admins on the server  
 `nano.admins list`  - Lists all admins on the server  
