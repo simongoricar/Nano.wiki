@@ -1,13 +1,13 @@
-####This is a guide on how to host Nano on your computer/server yourself.  
+#### This is a guide on how to host Nano on your computer/server yourself.  
   
-##1. Installing Python  
+## 1. Installing Python  
 First off, you must have Python 3.5+ installed.  
 If you don't have it, download it from the [official Python website](https://www.python.org/)  
 Make sure that you install a utility named `pip` too (included in the setup).
   
 ---  
 
-##2. Installing dependencies  
+## 2. Installing dependencies  
 Next, you must install some dependencies that Nano uses.
 * discord.py  
 * giphypop  
@@ -15,18 +15,20 @@ Next, you must install some dependencies that Nano uses.
 * aiohttp  
 * beautifulsoup4  
 * [osu_ds](https://github.com/DefaltSimon/osu-ds) (must be installed manually)  
-* steamapi
+* [steamapi](https://github.com/smiley/steamapi) (this too)
 * wikipedia  
 * PyYaml  
   
-####To install all of them (except osu-ds), run  
+#### To install them, execute this in your console:  
 `pip install discord.py giphypop requests aiohttp beautifulsoup4 steamapi wikipedia PyYaml`  
   
-To install osu-ds, simply download the source code and execute `python setup.py install` in that directory.
+To install *osu-ds* and *steamapi*, do one of two things:
+1. Download the source code and execute `python setup.py install` in that directory.  
+2. **Simpler:** Execute `pip install git+link_to_github_page`.
   
 ---
 
-##3. Configuring  
+## 3. Configuring  
 There is some configuring needed for Nano to work.  
   
 First off, take a look at `settings.ini`. Inside, set the token to your [bot application token](https://discordapp.com/developers/applications/me). Also, set the `ownerid` to your Discord id.  
@@ -35,9 +37,9 @@ Do the same for [Steam](https://steamcommunity.com/dev/apikey), [osu!](https://o
   
 --- 
   
-##4. Running  
+## 4. Running  
 By now Nano should be pretty much set up. To start it, simply run `startbot.bat` or `startbot.sh`, depending on your platform.  
   
-#####Have fun ;)
+##### Have fun ;)
 
-#####For additional support, visit our [Discord server](https://discord.gg/FZJB6UJ)
+##### For additional support, visit our [Discord server](https://discord.gg/FZJB6UJ)
