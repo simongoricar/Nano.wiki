@@ -1,13 +1,13 @@
-#Here is a list of all available commands:  
-#####(Applies to *Nano* version **3.3.2**)
+# Here is a list of all available commands:  
+##### (Applies to *Nano* version **3.3.2**)
 ---
 
-##1. Basic
+## 1. Basic
 **[] = mandatory, () = optional**  
   
   
   
-###Useful commands
+### Useful commands
 
 `!define`/`!wiki [word]` - Gives you the definition of a word from Wikipedia  
 `!urban [word]` - Gives you the definition of a word from Urban Dictionary  
@@ -17,7 +17,7 @@
 `!say (#channel) [message]` - Says something (#channel is optional). This is useful for announcements :P  
 
 
-###"Fun" commands
+### "Fun" commands
 
 `!8ball [question]` - Answers your questions. 8ball style.  
 `!meme [meme name]|[top text]|[bottom text]` - Captions a meme with your text. Take a look at [imgflip's meme list](https://imgflip.com/memegenerator) for convenience.  
@@ -32,7 +32,7 @@
 `!rip [mention]` - Rest in peperoni, man  
 
 
-###Help commands
+### Help commands
 
 `!help`  - General help  
 `!notifydev [message]` - Sends a message to the developer  
@@ -42,22 +42,22 @@
 `nano.prefix`  - Helps you figure out the current prefix  
 
 
-###TF2
+### TF2
 
 `!tf [item name]` - Gets item prices from backpack.tf (not great for items with unusual effects/sheens)  
 
 
-###Minecraft
+### Minecraft
 
 `!mc [item name or id:meta]` - Searches for items and displays their details
 
 
-###osu!
+### osu!
 
 `!osu [username/id]` - Displays stats for that osu! user.
 
 
-###Steam
+### Steam
 
 `!steam [end of user url/id]` - Searches for the specified steam id (same as !steam user)  
 `!steam friends [end of user url/id]` - Searches for all friends that the user has  
@@ -66,7 +66,7 @@
 `!steam user [end of user url/id]` - Searches for general info about the user  
 
 
-###Reminders  
+### Reminders  
 
 `time` examples: 1h 3min 25s, 2d 3min, 6h 2s, etc...  
 Please do **not** use **plural keywords** (such as mins, hrs, ...).  
@@ -80,7 +80,7 @@ Please do **not** use **plural keywords** (such as mins, hrs, ...).
 `!reminder list`  - Displays all ongoing timers.  
   
   
-###Polls
+### Polls
 
 `!vote [1,2,3,...]` - Votes for an option if there is voting going on  
 `!vote end`  - Simply ends the current vote on the server  
@@ -88,7 +88,7 @@ Please do **not** use **plural keywords** (such as mins, hrs, ...).
 `!vote status`  - Shows info about the current voting  
 
 
-###IMDB
+### IMDB
 
 `!imdb`  - General info about the IMDb search module  
 `!imdb help [command]` - Displays available commands regarding IMDb.  
@@ -98,7 +98,7 @@ Please do **not** use **plural keywords** (such as mins, hrs, ...).
 `!imdb trailer [film/series/person name]` - Gives you a link to the trailer of a film/series  
   
   
-###Other
+### Other
 `!github`  - Link to Nano's source code on GitHub  
 `!stats`  - Some stats like message count and stuff like that  
 `!status`  - Displays current status: server, user and channel count  
@@ -110,7 +110,7 @@ Please do **not** use **plural keywords** (such as mins, hrs, ...).
 
 ---  
 
-##2. Moderator commands  
+## 2. Moderator commands  
 There commands can only be accessed by moderators. A member is counted as an admin if: he/she has a role named "Nano Mod".  
   
 `!ban`/`nano.ban [mention]` - Bans a member  
@@ -127,24 +127,24 @@ There commands can only be accessed by moderators. A member is counted as an adm
   
 ---
   
-##2. Admin commands
+## 2. Admin commands
 These commands can only be accessed by admins. A member is counted as an admin if: he/she has a role named "Nano Admin" OR if the user was added to the admin list (see *Admin managment*).  
 
 
-###Custom commands
+### Custom commands
 
 `!cmd add command|response` - Adds a command to the server  
 `!cmd list`  - Returns a server-specific command list  
 `!cmd remove [command]` - Removes a command from the server  
 `!cmd status [command]` - Displays how many commands you have and how many more you can register  
   
-###Server settings
+### Server settings
 
 Admins can put nano to "sleep" - the bot will not respond to any commands. The command is effective only on that server, of course.  
 `nano.sleep`  - Puts Nano to sleep  
 `nano.wake`  - Wakes Nano up  
 
-######The following formatting applies to the commands below: `:user` -> user name, `:server` -> server name (in welcome message).
+###### The following formatting applies to the commands below: `:user` -> user name, `:server` -> server name (in welcome message).
   
 `!banmsg [content]` - Sets the message sent when a member is banned  
 `!kickmsg [content]` - Sets the message sent when a member is kicked  
@@ -157,8 +157,8 @@ Admins can put nano to "sleep" - the bot will not respond to any commands. The c
 `nano.displaysettings`  - Displays all server settings  
 `nano.changeprefix` prefix - Changes the prefix on the server  
   
-#####**Moderation settings**  
-######Sets server settings like word, spam, invite filtering and log channel  
+##### **Moderation settings**  
+###### Sets server settings like word, spam, invite filtering and log channel  
 
 `nano.settings logchannel [None/channel name]` - sets the log channel (set to None to disable)  
 `nano.settings spamfilter [True/False]` - enables or disables the spam filter  
@@ -166,17 +166,17 @@ Admins can put nano to "sleep" - the bot will not respond to any commands. The c
 `nano.settings invitefilter [True/False]` - enables or disables the invite filter  
 
   
-######**Blacklisting** makes Nano not respond to commands in the channels you choose.  
+###### **Blacklisting** makes Nano not respond to commands in the channels you choose.  
 `nano.blacklist add [channel name]` - Adds a channel to command blacklist  
 `nano.blacklist remove [channel name]` - Removes a channel from command blacklist  
   
-###Role management
+### Role management
 
 `!role add [role name] [mention]` - Adds a role to the user  
 `!role remove [role name] [mention]` - Removes a role from the user  
 `!role replaceall [role name] [mention]` - Replace all roles with the specified one for a user  
 
-###Admin management
+### Admin management
 If you do not want to assign roles, you can use this command *(NOT RECOMMENDED)*  
 
 `nano.admins add [mention]` - Adds a user to admins on the server  
@@ -185,7 +185,7 @@ If you do not want to assign roles, you can use this command *(NOT RECOMMENDED)*
   
 ---  
 
-##3. Bot-owner commands (if you run the bot yourself)
+## 3. Bot-owner commands (if you run the bot yourself)
 
 `nano.kill` - Shuts down the bot  
 `nano.playing [status]` - Changes 'playing' status  
