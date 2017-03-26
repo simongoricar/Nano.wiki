@@ -128,7 +128,7 @@ There commands can only be accessed by moderators. A member is counted as an adm
 ---
   
 ## 2. Admin commands
-These commands can only be accessed by admins. A member is counted as an admin if: he/she has a role named "Nano Admin" OR if the user was added to the admin list (see *Admin managment*).  
+These commands can only be accessed by admins. A member is counted as an admin if: he/she has a role named "Nano Admin".  
 
 
 ### Custom commands
@@ -176,13 +176,6 @@ Admins can put nano to "sleep" - the bot will not respond to any commands. The c
 `!role remove [role name] [mention]` - Removes a role from the user  
 `!role replaceall [role name] [mention]` - Replace all roles with the specified one for a user  
 
-### Admin management
-If you do not want to assign roles, you can use this command *(NOT RECOMMENDED)*  
-
-`nano.admins add [mention]` - Adds a user to admins on the server  
-`nano.admins list`  - Lists all admins on the server  
-`nano.admins remove [mention]` - Removes a user from admins on the server  
-  
 ---  
 
 ## 3. Bot-owner commands (if you run the bot yourself)
