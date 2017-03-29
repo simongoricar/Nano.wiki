@@ -1,5 +1,5 @@
 # Here is a list of all available commands:  
-##### (Applies to *Nano* version **3.3.2**)
+##### (Applies to *Nano* version **3.4.2**)
 ---
 
 ## 1. Basic
@@ -106,6 +106,7 @@ Please do **not** use **plural keywords** (such as mins, hrs, ...).
 `!uptime`  - Tells you for how long I have been running  
 `!members`  - Lists all members on the server  
 `!ping`  - Just to check if I'm alive. fyi: I love ping-pong  
+`!server` - General server info  
   
 
 ---  
