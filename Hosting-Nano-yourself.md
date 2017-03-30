@@ -20,7 +20,7 @@ Next, you must install some dependencies that Nano uses.
 * PyYaml  
   
 #### To install them, execute this in your console:  
-`pip install discord.py giphypop requests aiohttp beautifulsoup4 steamapi wikipedia PyYaml`  
+`pip install discord.py giphypop requests aiohttp beautifulsoup4 wikipedia PyYaml`  
   
 To install *osu-ds* and *steamapi*, do one of two things:
 1. Download the source code and execute `python setup.py install` in that directory.  
