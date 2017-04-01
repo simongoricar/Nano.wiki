@@ -77,7 +77,7 @@ Please do **not** use **plural keywords** (such as mins, hrs, ...).
 `!remind list`  - Displays all ongoing timers.  
 `!remind me in [time] : [message]` - Adds a reminder (reminds you in dm)  
 `!remind remove [timer description]` - Removes a timer with supplied description or time (or all timers with 'all')  
-`!reminder list`  - Displays all ongoing timers.  
+`!remind list`  - Displays all ongoing timers.  
   
   
 ### Polls
@@ -123,7 +123,7 @@ There commands can only be accessed by moderators. A member is counted as an adm
 `!unmute [mention or name]` - Un-mutes the user  
 `!muted`  - Displays a list of all members currently muted  
   
-`!nuke`  - Nukes (deletes) last x messages  
+`!nuke [number]`  - Nukes (deletes) last `number` or  messages. Keep in mind that you can only nuke messages up to 2 weeks old  
   
   
 ---
@@ -170,6 +170,7 @@ Admins can put nano to "sleep" - the bot will not respond to any commands. The c
 ###### **Blacklisting** makes Nano not respond to commands in the channels you choose.  
 `nano.blacklist add [channel name]` - Adds a channel to command blacklist  
 `nano.blacklist remove [channel name]` - Removes a channel from command blacklist  
+`nano.blacklist list` - Lists current channels blacklists  
   
 ### Role management
 
