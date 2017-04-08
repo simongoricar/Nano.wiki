@@ -1,5 +1,5 @@
 # Here is a list of all available commands:  
-##### (Applies to *Nano* version **3.4.2**)
+##### (Applies to *Nano* version **3.4.4**)
 ---
 
 ## 1. Basic
@@ -74,7 +74,6 @@ Please do **not** use **plural keywords** (such as mins, hrs, ...).
 `!remind`  - General things about the reminder system  
 `!remind help`  - Displays help about reminders.  
 `!remind here in [time] : [message]` - Adds a reminder (reminds everybody in current channel)  
-`!remind list`  - Displays all ongoing timers.  
 `!remind me in [time] : [message]` - Adds a reminder (reminds you in dm)  
 `!remind remove [timer description]` - Removes a timer with supplied description or time (or all timers with 'all')  
 `!remind list`  - Displays all ongoing timers.  
@@ -88,7 +87,8 @@ Please do **not** use **plural keywords** (such as mins, hrs, ...).
 `!vote status`  - Shows info about the current voting  
 
 
-### IMDB
+### IMDB  
+This module uses [Open Movie Database](http://www.omdbapi.com/).  
 
 `!imdb`  - General info about the IMDb search module  
 `!imdb help [command]` - Displays available commands regarding IMDb.  
@@ -117,7 +117,7 @@ There commands can only be accessed by moderators. A member is counted as an adm
 `!ban`/`nano.ban [mention]` - Bans a member  
 `!unban`/`nano.unban [mention]` - Unbans a member  
 `!kick`/`nano.kick [mention]` - Kicks a member  
-`!softban`/`nano.softban [time] @mention` - Temporarily bans a member (for time formatting see reminders)  
+`!softban [time] | @mention` - Temporarily bans a member (for time formatting see reminders)  
   
 `!mute [mention or name]` - Mutes the user - deletes all future messages from the user until he/she is un-muted  
 `!unmute [mention or name]` - Un-mutes the user  
