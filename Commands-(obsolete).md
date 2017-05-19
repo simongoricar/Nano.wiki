@@ -1,4 +1,10 @@
-# Here is a list of all available commands:  
+---
+# Commands have moved to [Nano's webpage](http://nanobot.pw/commands.html)
+---
+
+
+
+### Here is a list of all available commands:  
 ##### (Applies to *Nano* version **3.4.4**)
 ---
 
